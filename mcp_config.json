@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "google-colab-mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--python",
+        "3.13",
+        "--with",
+        "git+https://github.com/googlecolab/colab-mcp",
+        "python",
+        "scripts/colab_mcp_bridge.py"
+      ]
+    }
+  }
+}
